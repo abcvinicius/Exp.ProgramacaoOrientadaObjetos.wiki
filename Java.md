@@ -5,13 +5,14 @@
 	
 ## _Como Criar um Objeto?_
 * Criar uma Classe(Entidade)
-* Criar uma Classe e definir seus atributos(Todo Objeto possui um 'Atributo')
+* Definir seus atributos {Todo Objeto possui um 'Atributo'}
+* Definir sua operação(ação/comportamento) {Todo Objeto possui uma ação}
 > ObsDeCriação: >Objeto(Classe/Entidade) começa com letra Maiúscula >Atributos letras minúsculas, sem espaço, quando for dar um espaço colocar uma letra em maiúsculo para separar as letras e conseguir ler. _Ex. "dataNascimento"_.
 
 _`Exemplo:`_
 
-![Classe Aluno](https://user-images.githubusercontent.com/101998147/176935749-b2bf806f-fa7a-4e3d-bb76-a159bfe53332.png)
-> Aluno(Classe) >Tem Atributos(ra, nome, dataNascimento)
+![Classe Aluno](https://user-images.githubusercontent.com/101998147/176944110-e7788b5b-5a4e-4270-a174-b5b59259f731.png)
+> Aluno(Classe) >Tem Atributos(ra, nome, dataNascimento) >Tem Operação (realizarAvaliacao())
 
 ##
 
