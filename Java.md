@@ -42,7 +42,7 @@
  * Associação define um relacionamento entre duas classes que permite que um objeto faça com que outro objeto 
    realize uma ação em seu lugar.
 
-## Oque é Grau de Relacionamento?
+## Grau de Relacionamento?
 
  * Conhecido também por Cardinalidade, o Grau de Relacionamento é o 'relacionamento' entre duas Entidades/Tabelas, 
    onde ele define o "Grau do Relacionamento" entre as Entidades.
