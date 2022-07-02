@@ -33,12 +33,12 @@
 
 # Associação e herança
 
-## _O que é Herança?_
+## _O que é Herança & Associação?_
 
+_**Herança:**_
  * É a permissão que classes tem de compartilhar atributos e métodos, através de "heranças".
 
-## _O que é Associação?_
-
+_**Associação:**_
  * Associação define um relacionamento entre duas classes que permite que um objeto faça com que outro objeto 
    realize uma ação em seu lugar.
 
