@@ -3,8 +3,9 @@
   ## _POO?_
 
    ### _Oque é?_
-     * Criação de Objeto. Aproximação entre o mundo real e o mundo virtual, através da criação e interação entre 
-      objetos, atributos, códigos, métodos, entre outros.
+
+   * Criação de Objeto. Aproximação entre o mundo real e o mundo virtual, através da criação e interação entre 
+     objetos, atributos, códigos, métodos, entre outros.
 
 ***
 
@@ -26,5 +27,5 @@
   ## Associação e herança
 
    ### _O que é Associação?_
-    * Associação define um relacionamento entre duas classes que permite que um objeto faça com que outro objeto 
-      realize uma ação em seu lugar.
+   * Associação define um relacionamento entre duas classes que permite que um objeto faça com que outro objeto 
+     realize uma ação em seu lugar.
