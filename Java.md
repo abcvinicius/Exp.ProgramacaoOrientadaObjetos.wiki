@@ -1,11 +1,11 @@
 # **_Programação orientada a objetos_**
 
-  ## _Oque é?_
+  ### _Oque é?_
 - Criação de Objeto. Aproximação entre o mundo real e o mundo virtual, através da criação e interação entre objetos, atributos, códigos, métodos, entre outros.
 
 ***
 
-## _Como Criar um Objeto?_
+### _Como Criar um Objeto?_
 * Criar uma Classe(Entidade)
 * Definir seus atributos {Todo Objeto possui um 'Atributo'}
 * Definir sua operação(ação/comportamento) {Todo Objeto possui uma ação}
@@ -20,5 +20,5 @@ _`Exemplo:`_
 
 ## Associação e herança
 
-### O que é Associação?
-- _Associação define um relacionamento entre duas classes que permite que um objeto faça com que outro objeto realize uma ação em seu lugar_.
+### _O que é Associação?_
+- Associação define um relacionamento entre duas classes que permite que um objeto faça com que outro objeto realize uma ação em seu lugar.
