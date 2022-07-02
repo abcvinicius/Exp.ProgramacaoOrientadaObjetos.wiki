@@ -3,15 +3,20 @@
 ## _POO?_
 
 ### _Oque é?_
+ 
  * Uma Aproximação entre o mundo real e o mundo virtual, através da criação e interação entre 
    objetos, atributos, códigos, métodos, entre outros. Na pratica é nada mais que uma Entidade.
 
 ***
 
 ## _Como Criar um Objeto?_
+ 
  * Criar uma Classe(Entidade)
+
  * Definir seus atributos {Todo Objeto possui um 'Atributo'}
+ 
  * Definir sua operação(ação/comportamento) {Todo Objeto possui uma ação}  
+ 
  > ObsDeCriação: >Objeto(Classe/Entidade) começa com letra Maiúscula >Atributos letras minúsculas, sem espaço, 
    quando for dar um espaço colocar uma letra em maiúsculo para separar as letras e conseguir ler. _Ex. 
    "dataNascimento"_.
@@ -25,21 +30,32 @@
 
 ## Associação e herança
 
+### _O que é Herança?_
+ 
+ * É a permissão que classes tem de compartilhar atributos e métodos, através de "heranças".
+
 ### _O que é Associação?_
 
  * Associação define um relacionamento entre duas classes que permite que um objeto faça com que outro objeto 
    realize uma ação em seu lugar.
 
 ### Oque é Grau de Relacionamento?
- * Conhecido também por Cardinalidade, o Grau de Relacionamento é o 'relacionamento' entre duas Entidades/Tabelas, onde ele define o "Grau do Relacionamento" entre as Entidades.
+
+ * Conhecido também por Cardinalidade, o Grau de Relacionamento é o 'relacionamento' entre duas Entidades/Tabelas, 
+   onde ele define o "Grau do Relacionamento" entre as Entidades.
 
 #### _Os Três Graus de Relacionamento:_
  
-1.Relacionamento de Um para Um
+* Relacionamento de Um para Um (1 1)
 
-2. Relacionamento de Um para Muitos ou Muitos para Um
+* Relacionamento de Um para Muitos ou Muitos para Um (1 N)
 
-3. Relacionamento de Muitos para Muitos
+* Relacionamento de Muitos para Muitos (N N)
 
-### _O que é Herança?_
- * É a permissão que classes tem de compartilhar atributos e métodos, através de "heranças".
+#### _Nas Cardinaliades temos:_
+ 
+* Cardinalidade Máxima: Número máximo de vezes que uma entidade A pode ocorrer em B. Pode assumir o valor de 1 ou N 
+  (inúmeras vezes).
+
+* Cardinalidade Mínima: Número mínimo de vezes que uma entidade A pode ocorrer em B. Pode assumir o valor de 0 ou 1
+
