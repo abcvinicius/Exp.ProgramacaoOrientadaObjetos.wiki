@@ -2,7 +2,9 @@
 
   ## _Oque é?_
 - Criação de Objeto. Aproximação entre o mundo real e o mundo virtual, através da criação e interação entre objetos, atributos, códigos, métodos, entre outros.
-	
+
+***
+
 ## _Como Criar um Objeto?_
 * Criar uma Classe(Entidade)
 * Definir seus atributos {Todo Objeto possui um 'Atributo'}
@@ -14,17 +16,9 @@ _`Exemplo:`_
 ![Classe Aluno](https://user-images.githubusercontent.com/101998147/176944110-e7788b5b-5a4e-4270-a174-b5b59259f731.png)
 > Aluno(Classe) >Tem Atributos(ra, nome, dataNascimento) >Tem Operação (realizarAvaliacao())
 
-##
+***
 
+## Associação e herança
 
-
-##
-
-
-
-##
-
-
-
-##
-
+### O que é Associação?
+- _Associação define um relacionamento entre duas classes que permite que um objeto faça com que outro objeto realize uma ação em seu lugar_.
