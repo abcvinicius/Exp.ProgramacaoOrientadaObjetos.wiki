@@ -1,8 +1,6 @@
 # **_Programação orientada a objetos_**
 
-## _POO?_
-
-### _Oque é?_
+## _Oque é?_
  
  * Uma Aproximação entre o mundo real e o mundo virtual, através da criação e interação entre 
    objetos, atributos, códigos, métodos, entre outros. Na pratica é nada mais que uma Entidade.
