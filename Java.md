@@ -1,21 +1,20 @@
 # **_Programação orientada a objetos_**
 
-  ## _POO?_
+## _POO?_
 
-   ### _Oque é?_
-
-   * Criação de Objeto. Aproximação entre o mundo real e o mundo virtual, através da criação e interação entre 
-     objetos, atributos, códigos, métodos, entre outros.
+### _Oque é?_
+ * Uma Aproximação entre o mundo real e o mundo virtual, através da criação e interação entre 
+   objetos, atributos, códigos, métodos, entre outros. Na pratica é nada mais que uma Entidade.
 
 ***
 
-  ## _Como Criar um Objeto?_
-   * Criar uma Classe(Entidade)
-   * Definir seus atributos {Todo Objeto possui um 'Atributo'}
-   * Definir sua operação(ação/comportamento) {Todo Objeto possui uma ação}
-    > ObsDeCriação: >Objeto(Classe/Entidade) começa com letra Maiúscula >Atributos letras minúsculas, sem espaço, 
-      quando for dar um espaço colocar uma letra em maiúsculo para separar as letras e conseguir ler. _Ex. 
-      "dataNascimento"_.
+## _Como Criar um Objeto?_
+ * Criar uma Classe(Entidade)
+ * Definir seus atributos {Todo Objeto possui um 'Atributo'}
+ * Definir sua operação(ação/comportamento) {Todo Objeto possui uma ação}  
+ > ObsDeCriação: >Objeto(Classe/Entidade) começa com letra Maiúscula >Atributos letras minúsculas, sem espaço, 
+   quando for dar um espaço colocar uma letra em maiúsculo para separar as letras e conseguir ler. _Ex. 
+   "dataNascimento"_.
 
  _`Exemplo:`_
 
@@ -24,8 +23,23 @@
 
 ***
 
-  ## Associação e herança
+## Associação e herança
 
-   ### _O que é Associação?_
-   * Associação define um relacionamento entre duas classes que permite que um objeto faça com que outro objeto 
-     realize uma ação em seu lugar.
+### _O que é Associação?_
+
+ * Associação define um relacionamento entre duas classes que permite que um objeto faça com que outro objeto 
+   realize uma ação em seu lugar.
+
+### Oque é Grau de Relacionamento?
+ * Conhecido também por Cardinalidade, o Grau de Relacionamento é o 'relacionamento' entre duas Entidades/Tabelas, onde ele define o "Grau do Relacionamento" entre as Entidades.
+
+#### _Os Três Graus de Relacionamento:_
+ 
+1.Relacionamento de Um para Um
+
+2. Relacionamento de Um para Muitos ou Muitos para Um
+
+3. Relacionamento de Muitos para Muitos
+
+### _O que é Herança?_
+ * É a permissão que classes tem de compartilhar atributos e métodos, através de "heranças".
