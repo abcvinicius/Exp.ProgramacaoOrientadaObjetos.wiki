@@ -51,7 +51,7 @@ _**Associação:**_
  
 * Relacionamento de Um para Um (1 x 1)
 
-![Relacionamento 1 X N](https://consultabd.files.wordpress.com/2019/09/img01_1x1.png)
+![Relacionamento 1 X N](https://consultabd.files.wordpress.com/2019/09/img01_1x1.jpg)
 
 
 * Relacionamento de Um para Muitos ou Muitos para Um (1 x N)
