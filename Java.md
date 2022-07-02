@@ -49,11 +49,18 @@ _**Associação:**_
 
 ### _Os Três Graus de Relacionamento:_
  
-* Relacionamento de Um para Um (1 1)
+* Relacionamento de Um para Um (1 x 1)
 
-* Relacionamento de Um para Muitos ou Muitos para Um (1 N)
 
-* Relacionamento de Muitos para Muitos (N N)
+
+* Relacionamento de Um para Muitos ou Muitos para Um (1 x N)
+
+![Relacionamento 1 X N](https://user-images.githubusercontent.com/101998147/176983219-c9f34699-dc1c-4773-9664-4aaa2cf218d6.png)
+
+
+* Relacionamento de Muitos para Muitos (N x N)
+
+
 
 ### _Tipos de Cardinalidades:_
  
